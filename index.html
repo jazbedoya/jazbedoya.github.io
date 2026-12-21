@@ -107,7 +107,6 @@ section{padding-block:clamp(72px,10vw,130px)}
       <div class="ctas"><a class="btn pri" href="#trabajos">Ver trabajos</a><a class="btn" href="https://wa.me/34625771048"><span class="lg">Escríbeme por</span>WhatsApp</a></div>
     </div>
   </div>
-  <div id="cursores-hero" aria-hidden="true"></div>
 </header>
 
 <!-- Trabajos -->
@@ -197,7 +196,7 @@ section{padding-block:clamp(72px,10vw,130px)}
         <div><b>600</b><span>pruebas automáticas protegen la plataforma de cursos: 355 unitarias y 245 en navegador.</span></div>
         <div><b>0,002 $</b><span>o menos cuesta cada conversación de AsistIA.</span></div>
         <div><b>3 años</b><span>de backend para banca y crédito antes de trabajar por mi cuenta.</span></div>
-        <div><b>5</b><span>proyectos con enlace público para que los pruebes tú.</span></div>
+        <div><b>6</b><span>proyectos con enlace público para que los pruebes tú.</span></div>
       </div>
     </div>
     <aside class="tray" aria-label="Trayectoria">
@@ -346,9 +345,7 @@ section{padding-block:clamp(72px,10vw,130px)}
 .barra{transition:transform .35s ease,opacity .35s ease}
 .barra.oculta{transform:translate(-50%,140%);opacity:0;pointer-events:none}
 .cur{position:fixed;left:0;top:0;z-index:40;}
-#cursores-hero{position:absolute;inset:0;pointer-events:none;z-index:3}
-#cursores-hero .cur{position:absolute}
-.cur{pointer-events:none;display:flex;align-items:flex-start;gap:2px;will-change:transform}
+.cur{pointer-events:none;transition:opacity .3s ease;display:flex;align-items:flex-start;gap:2px;will-change:transform}
 .cur svg{width:16px;height:16px;flex:none;margin-top:-2px}
 .cur span{font:600 11px/1 Inter,sans-serif;color:#3b2c25;box-shadow:0 4px 12px -6px rgba(59,44,37,.5);padding:5px 8px;border-radius:6px;margin-top:10px;white-space:nowrap}
 @media (prefers-reduced-motion:reduce){.cur{display:none}}
@@ -389,11 +386,11 @@ const P = [
   h:['AsistIA prepara el contrato renovado con su plantilla y el correo para firmarlo.','Nada se envía hasta que alguien del equipo pulsa «Enviar».','El equipo pregunta por tarifas y habitaciones y la respuesta sale de sus documentos.'],
   s:['AsistIA','Python','PostgreSQL + pgvector','Claude'],
   u:[], priv:'Panel privado del cliente'},
- {t:'Tres Lapachos', q:'Web para vender lotes de terreno', st:'Demo con datos de ejemplo', on:0, img:'lotes', alt:'Lotes de colores dibujados sobre la foto de dron de una finca',
+ {t:'Finca Las Rocas', q:'Web para vender lotes de terreno', st:'Propuesta · datos de ejemplo', on:1, img:'lotes', alt:'Lotes de colores dibujados sobre la foto de dron de una finca',
   p:'Vender lotes por WhatsApp con fotos sueltas: el comprador no ve dónde está cada lote ni cuánto cuesta.',
-  h:['Entrada con un vuelo desde el espacio hasta la finca.','Lotes dibujados sobre la foto del dron: un toque muestra medidas, precio contado y cuotas.','Plano interactivo y vista 360°.'],
-  s:['JavaScript','Canvas','Imágenes de satélite y dron','Vista 360°'],
-  u:[], priv:'Vídeo de la demo en Instagram'},
+  h:['Plano interactivo con los 79 lotes: un toque muestra medidas, precio y si está libre, reservado o vendido.','Vista 360° desde el terreno, con carteles en los lotes libres.','Cómo llegar, cómo comprar en cuotas y visita coordinada por WhatsApp.'],
+  s:['JavaScript','Canvas','Imágenes de satélite y dron','Vista 360°','Vercel'],
+  u:[['propuesta-lotes-jb.vercel.app','https://propuesta-lotes-jb.vercel.app/']]},
  {t:'Vídeos con IA', q:'Reels y un vídeo para inversores', st:'Publicados en Instagram', on:1, img:'videos', alt:'Portadas de los vídeos de Enerjet, Agro Digital y AsistIA',
   p:'Explicar un producto en 30 a 90 segundos a quien hace scroll, en su idioma y en su moneda.',
   h:['Enerjet en cuatro versiones: España, inglés, Paraguay en guaraníes y Argentina en pesos.','Vídeo para inversores de Agro Digital, un marketplace mayorista.','Reels de AsistIA, RutaReparto y Paraguay Nos Ayudamos con voz IA y subtítulos palabra a palabra.'],
@@ -443,30 +440,68 @@ const mail = document.getElementById('mail').textContent;
 const copia = async b => { const o = b.textContent; try { await navigator.clipboard.writeText(mail); b.textContent = 'Copiado'; } catch (e) { const r = document.createRange(); r.selectNodeContents(document.getElementById('mail')); const s = getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = 'Seleccionado: cópialo'; } setTimeout(() => b.textContent = o, 2200); };
 ['copiar1', 'copiar2'].forEach(id => document.getElementById(id).addEventListener('click', e => copia(e.currentTarget)));
 
-/* Cursores de agentes: nombres de las herramientas con las que trabajo */
+/* Cursores de agentes: bajan contigo y solo se paran donde no hay nada que leer */
 if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
   const A = [['Claude Code','#e9bba8'],['Pruebas','#d8c1b0'],['RAG','#f0d2c4'],['Stripe','#d6a7a0'],['Copias','#e6c9bd'],['Voz IA','#cdb3a2'],['Despliegue','#efc6b6'],['SEO','#dcb7a8']];
   const movil = innerWidth < 700;
   const n = movil ? 3 : A.length;
   document.getElementById('nag').textContent = A.length;
-  const box = document.getElementById(movil ? 'cursores-hero' : 'cursores');
-  const zona = movil ? [.02, .98, .075, .15] : [.03, .82, .12, .72];
-  const C = A.slice(0, n).map(([t, c], i) => {
+  const box = document.getElementById('cursores');
+  const OCUPA = 'p:not(.word),h1,h2,h3,h4,h5,li,a,button,img,svg,input,label,dt,dd,table,figure,article,nav,.barra,.mock,.foto,.ctas,.flechas,.tags,.stack';
+  const conTexto = el => [...el.childNodes].some(t => t.nodeType === 3 && t.textContent.trim());
+  const libre = (x, y, w, h) => {
+    if (x < 6 || y < 6 || x + w > innerWidth - 6 || y + h > innerHeight - 6) return false;
+    for (const fx of [.04, .5, .96]) for (const fy of [.08, .92]) {
+      const el = document.elementFromPoint(x + w * fx, y + h * fy);
+      if (!el || el.closest(OCUPA) || conTexto(el)) return false;
+    }
+    return true;
+  };
+  const C = [];
+  const busca = c => {
+    let mejor = null, coste = 1e9;
+    const salto = movil ? 90 : 170;
+    for (let i = 0; i < 40; i++) {
+      const x = 8 + Math.random() * (innerWidth - c.bw - 16), y = 60 + Math.random() * (innerHeight - c.bh - 130);
+      if (C.some(o => o !== c && Math.abs(o.tx - x) < o.bw + 10 && Math.abs(o.ty - y) < o.bh + 6)) continue;
+      if (!libre(x - 6, y - 6, c.bw + 12, c.bh + 12)) continue;
+      const k = Math.abs(Math.hypot(x - c.x, y - c.y) - salto);
+      if (k < coste) { coste = k; mejor = [x, y]; }
+    }
+    return mejor;
+  };
+  A.slice(0, n).forEach(([t, col]) => {
     const el = document.createElement('div'); el.className = 'cur';
-    el.innerHTML = `<svg viewBox="0 0 16 16"><path d="M1 1l5.5 13 2-5.5L14 6.5z" fill="${c}" stroke="#3b2c25" stroke-width="1"/></svg><span style="background:${c}">${t}</span>`;
+    el.innerHTML = `<svg viewBox="0 0 16 16"><path d="M1 1l5.5 13 2-5.5L14 6.5z" fill="${col}" stroke="#3b2c25" stroke-width="1"/></svg><span style="background:${col}">${t}</span>`;
+    el.style.opacity = 0;
     box.appendChild(el);
-    const rx = () => zona[0] + Math.random() * (zona[1] - zona[0] - (movil ? .32 : 0)), ry = () => zona[2] + Math.random() * (zona[3] - zona[2]);
-    return {el, rx, ry, x: rx(), y: ry(), tx: rx(), ty: ry(), v: .0016 + Math.random() * .0016, w: 0};
+    const c = {el, bw: el.offsetWidth, bh: el.offsetHeight, x: innerWidth / 2, y: innerHeight / 2, tx: -999, ty: -999, op: 0, espera: 0, quieto: 1e9, s: .05 + Math.random() * .04};
+    C.push(c);
+    const t0 = busca(c); if (t0) { [c.x, c.y] = [c.tx, c.ty] = t0; c.op = 1; }
   });
-  let last = 0;
+  let last = 0, rev = 0;
   const tick = now => {
     const dt = Math.min(64, now - (last || now)); last = now;
-    const W = movil ? box.clientWidth : innerWidth, H = movil ? box.clientHeight : innerHeight;
+    rev += dt; const mira = rev > 140; if (mira) rev = 0;
     for (const c of C) {
       const dx = c.tx - c.x, dy = c.ty - c.y, d = Math.hypot(dx, dy);
-      if (d < .02) { c.w += dt; if (c.w > 700 + Math.random() * 1600) { c.tx = c.rx(); c.ty = c.ry(); c.w = 0; } }
-      else { const k = Math.min(1, c.v * dt / d * (0.4 + d)); c.x += dx * k; c.y += dy * k; }
-      c.el.style.transform = `translate(${(c.x * W) | 0}px,${(c.y * H) | 0}px)`;
+      if (d < 1.5) {
+        c.quieto += dt;
+        // Al bajar la página el texto se mueve debajo: si ahora tapa algo, se aparta.
+        if (mira && !libre(c.x - 3, c.y - 3, c.bw + 6, c.bh + 6)) c.quieto = 1e9;
+        if (c.quieto > c.espera) {
+          const t = busca(c);
+          if (t) { [c.tx, c.ty] = t; c.op = 1; } else c.op = 0;
+          c.quieto = 0; c.espera = 900 + Math.random() * 2400;
+        }
+      } else {
+        const k = Math.min(1, dt * (c.s / d + .0045));
+        c.x += dx * k; c.y += dy * k;
+        // De camino, si pasa por encima de texto se vuelve casi transparente.
+        if (mira && c.op) c.op = libre(c.x, c.y, c.bw, c.bh) ? 1 : .2;
+      }
+      c.el.style.opacity = c.op;
+      c.el.style.transform = `translate(${c.x | 0}px,${c.y | 0}px)`;
     }
     requestAnimationFrame(tick);
   };
