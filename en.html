@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Jazmín Bedoya · Portfolio</title>
+<meta name="description" content="Jazmín Bedoya, backend and AI engineer in Málaga, Spain. I find the tasks you repeat in your business and automate them with AI: assistants, payments and websites that run on their own.">
+<link rel="canonical" href="https://jazbedoya.github.io/en.html">
+<link rel="alternate" hreflang="es" href="https://jazbedoya.github.io/">
+<link rel="alternate" hreflang="en" href="https://jazbedoya.github.io/en.html">
+<link rel="alternate" hreflang="x-default" href="https://jazbedoya.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://jazbedoya.github.io/en.html">
+<meta property="og:title" content="Jazmín Bedoya · Backend and AI engineer">
+<meta property="og:description" content="I find the tasks you repeat in your business and automate them with AI. See the live projects.">
+<meta property="og:image" content="https://jazbedoya.github.io/img/og-en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f1e6de">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Jazmín Bedoya","jobTitle":"Backend and AI engineer","url":"https://jazbedoya.github.io/en.html","image":"https://jazbedoya.github.io/img/foto.webp","address":{"@type":"PostalAddress","addressLocality":"Málaga","addressCountry":"ES"},"sameAs":["https://github.com/jazbedoya","https://www.linkedin.com/in/jazm%C3%ADn-bedoya-a9000722a","https://www.upwork.com/freelancers/~01a57377f8bc20ebcb","https://www.instagram.com/jazbedoya/"]}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+[hidden]{display:none!important}img{max-width:100%}
+:root{color-scheme:light;--bg:#f1e6de;--bg2:#e8d8cc;--panel:#fbf6f2;--panel2:#f3e9e2;--line:#dcc8bb;--ink:#3b2c25;--body:#4f3e35;--mute:#7a6457;--mocha:#6e5a4e;--acc:#b76e79;--accd:#97525e;--accb:#a35a66;--acc2:#c98e7e;--sel:#b76e79;
+--rg:linear-gradient(115deg,#e9bba8 0%,#c98e7e 38%,#b76e79 62%,#dcab9b 100%);
+--d:'Anton',Impact,'Arial Narrow',sans-serif;--m:'JetBrains Mono',ui-monospace,Menlo,monospace;--s:'Instrument Serif',Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{font-family:var(--d);font-weight:400;line-height:.95;margin:0;letter-spacing:.005em;text-transform:uppercase;text-wrap:balance}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(20px,env(safe-area-inset-left,0px)) max(20px,env(safe-area-inset-right,0px))}
+.lab{font:500 13px/1.3 var(--m);color:var(--accd)}
+.big{font-size:clamp(48px,8.5vw,120px)}
+.big em{font-style:normal;display:block;width:fit-content;margin-top:-.04em;padding-top:.12em;background:var(--rg);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;font:600 15px Inter,sans-serif;text-decoration:none;border:1px solid var(--line);background:var(--panel2);color:var(--ink);cursor:pointer}
+.btn.pri{background:var(--accb);border-color:var(--accb);color:#fff}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--accd);outline-offset:3px}
+section{padding-block:clamp(72px,10vw,130px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<!-- Navegación -->
+<style>
+.nav{position:fixed;top:calc(12px + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);z-index:50;display:flex;align-items:center;gap:6px;padding:6px;border-radius:999px;background:rgba(110,90,78,.9);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.14)}
+.nav .logo{width:38px;height:38px;border-radius:50%;background:var(--rg);color:#3b2c25;display:grid;place-items:center;font:20px var(--d);text-decoration:none}
+.nav a.l{font-size:14px;text-decoration:none;color:#ead9cd;padding:8px 12px;border-radius:999px}
+.nav a.l:hover{color:#fff;background:rgba(255,255,255,.12)}
+.nav a.l.idioma{font:600 12px/1 var(--m);letter-spacing:.06em;color:#3b2c25;background:#ead9cd;padding:8px 10px;margin-left:2px}
+.nav a.l.idioma:hover{color:#3b2c25;background:#fff}
+@media(max-width:560px){.nav a.l.op{display:none}}
+</style>
+<nav class="nav" aria-label="Sections">
+  <a class="logo" href="#inicio" aria-label="Home">JB</a>
+  <a class="l op" href="#inicio">Home</a>
+  <a class="l" href="#trabajos">Work</a>
+  <a class="l op" href="#sobre-mi">About</a>
+  <a class="l" href="#contacto">Contact</a>
+  <a class="l idioma" href="./" hreflang="es" lang="es" aria-label="Versión en español">ES</a>
+</nav>
+
+<!-- Portada -->
+<style>
+.hero{position:relative;min-height:100svh;padding:0;overflow:hidden;display:flex;align-items:flex-end}
+.hero .word{position:absolute;left:50%;top:clamp(70px,9vw,96px);transform:translateX(-50%);font:clamp(60px,23vw,380px)/.82 var(--d);letter-spacing:-.01em;white-space:nowrap;margin:0;
+ background:linear-gradient(180deg,#e2ae9b 0%,#c98e7e 32%,#b76e79 55%,rgba(183,110,121,.08) 92%);-webkit-background-clip:text;background-clip:text;color:transparent;user-select:none}
+.hero .foto{position:absolute;right:max(2vw,calc(50% - 600px));bottom:0;width:min(40vw,500px);aspect-ratio:900/1368;
+ -webkit-mask-image:linear-gradient(180deg,#000 80%,transparent 100%);mask-image:linear-gradient(180deg,#000 80%,transparent 100%)}
+.hero .foto img{width:100%;height:100%;display:block;position:relative}
+.hero .foto::before{content:"";position:absolute;left:50%;top:14%;width:92%;aspect-ratio:1;transform:translateX(-50%);border-radius:50%;background:radial-gradient(circle at 35% 30%,#f6dccf 0%,#e2b2a1 45%,rgba(201,142,126,.0) 72%)}
+.hero .txt{position:relative;z-index:2;padding-bottom:clamp(90px,12vh,140px);max-width:560px}
+.hola{font:italic clamp(24px,3vw,34px)/1 var(--s);color:var(--ink);margin:0 0 6px}
+.nombre{position:relative;display:inline-block;font:clamp(64px,9vw,128px)/.88 var(--d);text-transform:uppercase;margin:0}
+.nombre b{color:var(--acc);font-weight:400}
+.rol{font:clamp(22px,2.6vw,34px)/1 var(--d);text-transform:uppercase;margin:22px 0 18px;color:var(--ink)}
+.rol span{color:var(--acc)}
+.hero p.intro{color:var(--body);max-width:46ch;margin:0 0 26px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:10px}
+.selbox{position:absolute;inset:-10px -14px;border:1.5px solid var(--sel);pointer-events:none}
+.selbox i{position:absolute;width:9px;height:9px;background:var(--panel);border:1.5px solid var(--sel)}
+.selbox i:nth-child(1){left:-5px;top:-5px}.selbox i:nth-child(2){right:-5px;top:-5px}.selbox i:nth-child(3){left:-5px;bottom:-5px}.selbox i:nth-child(4){right:-5px;bottom:-5px}
+.selbox span{position:absolute;left:calc(100% + 10px);top:50%;transform:translateY(-50%);background:var(--accb);color:#fff;font:500 11px/1 var(--m);padding:5px 7px;border-radius:3px;white-space:nowrap}
+@media(max-width:820px){
+ .hero{align-items:flex-end;min-height:auto;padding-top:calc(clamp(96px,26vw,200px) + env(safe-area-inset-top,0px))}
+ .hero .word{top:calc(64px + env(safe-area-inset-top,0px))}
+ .hero .foto{position:relative;right:auto;margin:0 auto -50px;width:min(76vw,400px);display:block}
+ .hero .wrap{display:flex;flex-direction:column}
+ .hero .txt{padding-bottom:118px;max-width:none}
+ .selbox span{display:none}
+ .hero p.intro{font-size:16.5px}
+ .hero .ctas{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+ .hero .ctas .btn{justify-content:center;padding:0 12px}
+ .hero .ctas .lg{display:none}
+}
+</style>
+<header class="hero" id="inicio">
+  <p class="word" aria-hidden="true">PORTFOLIO</p>
+  <div class="wrap" style="width:100%">
+    <div class="foto"><img src="img/foto.webp" alt="Portrait of Jazmín Bedoya smiling"></div>
+    <div class="txt">
+      <p class="hola">Hi, I’m</p>
+      <h1 class="nombre">Jazmín<br>Bedoya<b>.</b><span class="selbox" aria-hidden="true"><i></i><i></i><i></i><i></i><span>name · engineer</span></span></h1>
+      <p class="rol">Backend <span>&amp; AI engineer</span></p>
+      <p class="intro">I look at how your business runs, find the tasks you repeat every day (answering the same messages, copying data by hand, checking payments and invoices) and automate them with AI. You get time back for what actually grows your business, and I build it with the care of someone who spent three years writing software for banks. Based in Málaga, working remotely, in English and Spanish.</p>
+      <div class="ctas"><a class="btn pri" href="#trabajos">See my work</a><a class="btn" href="https://wa.me/34625771048"><span class="lg">Message me on</span>WhatsApp</a></div>
+    </div>
+  </div>
+</header>
+
+<!-- Trabajos -->
+<style>
+.tr-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+.tr-head p{color:var(--mute);max-width:44ch;margin:12px 0 0}
+.flechas{display:flex;gap:8px;align-items:center}
+.cuenta{font:500 13px var(--m);color:var(--mute);min-width:64px;text-align:center}
+.cuenta b{color:var(--ink);font-weight:500}
+@media(max-width:600px){.tr-head{margin-bottom:22px}.flechas{width:100%;justify-content:space-between}.carril{gap:12px}.card .cu{padding:20px 18px 22px}.card h3{font-size:30px}.card .n{font-size:38px}}
+.flechas button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--panel2);color:var(--ink);font-size:20px;cursor:pointer}
+.flechas button:hover{border-color:var(--accb);color:var(--accb)}
+.carril{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px max(20px,calc(50% - 600px)) 24px;scrollbar-width:thin;scrollbar-color:var(--acc2) transparent}
+.card{flex:0 0 min(560px,86vw);scroll-snap-align:center;background:var(--panel);box-shadow:0 18px 40px -28px rgba(110,90,78,.55);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.card .im{aspect-ratio:16/10;background:var(--panel2);position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.card .im img{width:100%;height:100%;object-fit:cover;display:block}
+.card .estado{position:absolute;left:14px;top:14px;white-space:nowrap;max-width:calc(100% - 28px);overflow:hidden;text-overflow:ellipsis;font:500 12px/1 var(--m);padding:7px 10px;border-radius:999px;background:rgba(251,246,242,.94);border:1px solid var(--line);color:var(--ink)}
+.card .estado.on::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--acc);margin-right:7px;vertical-align:1px}
+.card .cu{padding:22px 24px 24px;display:flex;flex-direction:column;gap:14px;flex:1}
+.card .nt{display:flex;align-items:baseline;gap:14px}
+.card .n{font:44px/1 var(--d);background:var(--rg);-webkit-background-clip:text;background-clip:text;color:transparent}
+.card h3{font-size:clamp(30px,3.4vw,40px)}
+.card .que{color:var(--ink);margin:0;font-weight:500}
+.card dl{margin:0;display:grid;gap:12px}
+.card dt{font:500 12px var(--m);color:var(--accd);margin-bottom:3px}
+.card dd{margin:0;color:var(--body);font-size:15px}
+.card ul{margin:0;padding-left:18px;display:grid;gap:5px}
+.card li::marker{color:var(--acc)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font:500 12px/1 var(--m);padding:7px 9px;border:1px solid var(--line);border-radius:7px;color:var(--body);background:var(--panel2)}
+.card .ir{margin-top:auto;padding-top:6px;display:flex;flex-wrap:wrap;gap:8px}
+.card .ir a{font:500 14px var(--m);color:var(--accd);text-decoration:none;border-bottom:1px solid rgba(151,82,94,.4)}
+.card .ir a:hover{border-color:var(--accd)}
+.card .ir span{font:500 13px var(--m);color:var(--mute)}
+.mock{height:100%;padding:26px;display:grid;align-content:center;gap:10px;background:#efe2d8;color:#3b2c25;font-size:14px}
+.mock .q{justify-self:end;background:var(--mocha);color:#f6ece5;padding:10px 14px;border-radius:14px 14px 4px 14px;max-width:80%}
+.mock .a{justify-self:start;background:#fff;padding:10px 14px;border-radius:14px 14px 14px 4px;max-width:85%;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.mock .doc{display:flex;justify-content:space-between;gap:10px;background:#fff;border:1px solid #d8d0c3;border-radius:10px;padding:10px 12px;font:500 12px var(--m)}
+.mock .doc b{background:var(--accb);color:#fff;padding:4px 8px;border-radius:6px;font-weight:600}
+.mock small{font:500 11px var(--m);color:#6b6459}
+.github{margin-top:26px;display:grid;gap:6px;color:var(--mute);font-size:15px}.github p{margin:0}
+.github a{color:var(--ink)}
+</style>
+<section id="trabajos">
+  <div class="wrap">
+    <div class="tr-head">
+      <div>
+        <p class="lab">Selected work · 2026</p>
+        <h2 class="big">Built to<em>work.</em></h2>
+        <p>Each card shows the problem, what I did, the stack and where to see it. The links open the public version.</p>
+      </div>
+      <div class="flechas"><button type="button" id="prev" aria-label="Previous project">←</button><span class="cuenta" id="cuenta" aria-live="polite"><b>01</b> / 08</span><button type="button" id="next" aria-label="Next project">→</button></div>
+    </div>
+  </div>
+  <div class="carril" id="carril" tabindex="0" aria-label="Projects, swipe to see more"></div>
+  <div class="wrap">
+    <div class="github"><p class="lab" style="color:var(--mute);margin:0">More on GitHub</p>
+      <p><a href="https://github.com/jazbedoya/asistente-legal-rag">asistente-legal-rag</a> · RAG to ask questions about rental contracts. Python, LangChain, Gemini and Chroma.</p>
+      <p><a href="https://github.com/jazbedoya/micro-task-app">micro-task-app</a> · Task manager: JWT API with 21 tests, Docker and 9 Kubernetes manifests on GKE.</p></div>
+  </div>
+</section>
+
+<!-- Cifras y trayectoria -->
+<style>
+.cif{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(30px,5vw,70px);align-items:start}
+.nums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 34px;margin-top:34px}
+.nums div{border-top:1px solid var(--line);padding-top:14px}
+.nums b{display:block;width:fit-content;font:clamp(40px,7vw,96px)/.95 var(--d);background:var(--rg);-webkit-background-clip:text;background-clip:text;color:transparent}
+.nums span{color:var(--body);font-size:15px}
+.tray{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:26px}
+.tray h3{font-size:26px;margin-bottom:6px}
+.tray ol{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:0}
+.tray li{display:grid;grid-template-columns:14px minmax(0,1fr);gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+.tray li::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--acc);margin-top:7px}
+.tray li:first-child::before{box-shadow:0 0 0 4px rgba(183,110,121,.25)}
+.tray strong{display:block}
+.tray small{color:var(--mute);font-size:14px}
+@media(max-width:900px){.cif{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.nums{gap:22px 18px;margin-top:26px}.nums span{font-size:14px}.tray{padding:22px 18px}}
+</style>
+<section style="background:var(--bg2);border-block:1px solid var(--line)">
+  <div class="wrap cif">
+    <div>
+      <p class="lab">By the numbers</p>
+      <h2 class="big">Built fast.<em>Used for real.</em></h2>
+      <div class="nums">
+        <div><b>600</b><span>automated tests protect the course platform: 355 unit tests and 245 in the browser.</span></div>
+        <div><b>$0.002</b><span>or less is what each AsistIA conversation costs.</span></div>
+        <div><b>3 years</b><span>of backend work for banking and credit before going freelance.</span></div>
+        <div><b>6</b><span>projects with a public link, so you can try them yourself.</span></div>
+      </div>
+    </div>
+    <aside class="tray" aria-label="Experience">
+      <p class="lab">Experience</p>
+      <h3>From banking to small businesses</h3>
+      <ol>
+        <li><div><strong>Freelance · 2026 – present</strong><small>AI assistants, Stripe payments and websites for businesses in Spain and Latin America.</small></div></li>
+        <li><div><strong>DXC Technology · Backend</strong><small>Crédit Agricole project: FastAPI microservices for banking notifications on Google Kubernetes Engine.</small></div></li>
+        <li><div><strong>Equifax · Developer</strong><small>Credit risk scoring microservice with Flask on Google Cloud.</small></div></li>
+      </ol>
+    </aside>
+  </div>
+</section>
+
+<!-- Sobre mí -->
+<style>
+.sobre .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,56px);margin-top:34px;font-size:18px;color:var(--body)}
+.sobre .cols p{margin:0}
+.sobre mark{background:rgba(201,142,126,.3);color:var(--ink);padding:0 3px;border-radius:3px}
+@media(max-width:760px){.sobre .cols{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sobre" id="sobre-mi">
+  <div class="wrap">
+    <p class="lab">About me</p>
+    <h2 class="big">Not just code.<em>Code people use.</em></h2>
+    <div class="cols">
+      <p>I’m Jazmín Bedoya, a backend and AI engineer in Málaga, Spain. Before going freelance I built services for banking and credit, where <mark>a mistake isn’t fixed with a “sorry”</mark>. Today I bring that same care to small businesses: assistants that answer for you, payments that never fail silently and websites that bring in customers.</p>
+      <p>I work with AI agents to build fast, and with automated tests and backups that I restore to check them, so that fast doesn’t mean fragile. I speak English and Spanish and work remotely with clients in Spain and Latin America. I also make the videos and presentations that explain what I build.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Herramientas y cómo trabajo -->
+<style>
+.herr{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(30px,5vw,70px);align-items:start}
+.stack{margin-top:30px;border-top:1px solid var(--line)}
+.stack div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.stack dt{font:500 13px var(--m);color:var(--accd);padding-top:3px}
+.stack dd{margin:0;color:var(--body)}
+.pasos{list-style:none;margin:30px 0 0;padding:0;display:grid;gap:14px}
+.pasos li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.pasos b{font:34px/1 var(--d);background:var(--rg);-webkit-background-clip:text;background-clip:text;color:transparent}
+.pasos strong{display:block;margin-bottom:2px}
+.pasos span{color:var(--mute);font-size:15px}
+@media(max-width:900px){.herr{grid-template-columns:minmax(0,1fr)}.stack div{grid-template-columns:minmax(0,1fr);gap:4px}}
+</style>
+<section style="background:var(--bg2);border-block:1px solid var(--line)">
+  <div class="wrap herr">
+    <div>
+      <p class="lab">Tools</p>
+      <h2 style="font-size:clamp(40px,5vw,64px)">What I build with</h2>
+      <dl class="stack">
+        <div><dt>AI</dt><dd>Claude, Gemini and OpenAI · RAG with pgvector and hybrid search · LangChain · tool calling · MCP · Claude Code</dd></div>
+        <div><dt>Backend</dt><dd>Python with FastAPI and Flask · Node.js · PostgreSQL · Redis · Row-Level Security · Supabase</dd></div>
+        <div><dt>Web</dt><dd>Next.js · React · TypeScript · Drizzle · WordPress · HTML, CSS and JavaScript</dd></div>
+        <div><dt>Payments</dt><dd>Stripe Checkout and signed webhooks · VAT invoices per country · Resend</dd></div>
+        <div><dt>Cloud</dt><dd>Google Cloud and Kubernetes · Docker · Railway · Vercel · Netlify · Neon · Render · GitHub Pages</dd></div>
+        <div><dt>Quality</dt><dd>Playwright · Vitest · tests on every change · backups restored and compared</dd></div>
+        <div><dt>Maps and OCR</dt><dd>Tesseract (OCR) · OpenStreetMap and OSRM · CartoCiudad · Google Maps · jsPDF</dd></div>
+        <div><dt>Content</dt><dd>Video with canvas, Playwright and ffmpeg · AI voices · Google Analytics · Metricool</dd></div>
+      </dl>
+    </div>
+    <div>
+      <p class="lab">How I work</p>
+      <h2 style="font-size:clamp(40px,5vw,64px)">From your problem to something people use</h2>
+      <ol class="pasos">
+        <li><b>01</b><div><strong>I find out what eats your time</strong><span>And we agree on the number that has to improve: messages, hours, sales or errors.</span></div></li>
+        <li><b>02</b><div><strong>I build with AI agents</strong><span>Fast, but with tests that fail before the fix and run on every change.</span></div></li>
+        <li><b>03</b><div><strong>I launch it and measure it</strong><span>A backup before every deploy, and a check in production.</span></div></li>
+        <li><b>04</b><div><strong>You stay in control</strong><span>Nothing reaches your customers without your click, and I show you how to read your data.</span></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- Lo que ganas -->
+<style>
+.gana{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:38px}
+.gana article{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.gana h3{font-size:26px;line-height:1.04}
+.gana p{margin:0;color:var(--body);font-size:15px}
+.gana small{margin-top:auto;font:500 12px var(--m);color:var(--accd)}
+@media(max-width:1000px){.gana{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.gana{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:calc(-1 * max(20px,env(safe-area-inset-left,0px)));padding:4px max(20px,env(safe-area-inset-left,0px)) 14px;scrollbar-width:none}
+ .gana article{flex:0 0 76vw;scroll-snap-align:center;min-height:210px}
+ .gana::-webkit-scrollbar{display:none}
+ .desliza{display:block!important}}
+.desliza{display:none;margin:14px 0 0;font:500 13px var(--m);color:var(--mute)}
+</style>
+<section id="ganas">
+  <div class="wrap">
+    <p class="lab">For your business</p>
+    <h2 class="big">What you get<em>with me.</em></h2>
+    <div class="gana" id="gana"></div>
+    <p class="desliza">Swipe to see all 8 →</p>
+  </div>
+</section>
+
+<!-- Contacto -->
+<style>
+.cont{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(30px,5vw,70px);align-items:center}
+.cont p.t{color:#eadbd0;font-size:18px;max-width:44ch;margin:22px 0 26px}
+.vias{display:grid;gap:0;border-top:1px solid var(--line)}
+#contacto{background:var(--mocha);color:#f6ece5}#contacto .lab{color:#ecc0b1}#contacto .big{color:#f6ece5}
+#contacto .btn:not(.pri){background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.28);color:#f6ece5}
+#contacto .vias{border-color:rgba(255,255,255,.2)}
+.vias div{display:grid;grid-template-columns:110px minmax(0,1fr) auto;gap:12px;align-items:center;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.2)}
+.vias dt{font:500 12px var(--m);color:#d9c3b6}
+.vias dd{margin:0;font-weight:500;overflow-wrap:anywhere}
+.vias a{text-decoration:none}
+.vias a:hover{color:#ecc0b1}
+.copiar{min-height:36px;padding:0 12px;font-size:13px}
+@media(max-width:860px){.cont{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.vias div{grid-template-columns:minmax(0,1fr) auto;gap:2px 12px}.vias dt{grid-column:1/-1}.vias dd{font-size:17px}
+ #contacto .big{font-size:clamp(52px,15vw,120px)}}
+.pie{padding:28px 0 110px;background:#5e4b40;color:#d9c3b6;font-size:14px}
+.pie .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+</style>
+<section id="contacto">
+  <div class="wrap cont">
+    <div>
+      <p class="lab">Contact</p>
+      <h2 class="big">Let’s work<em>together.</em></h2>
+      <p class="t">Tell me what eats your time in your business and I’ll tell you how I’d solve it, how long it would take and what it would cost.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:10px"><a class="btn pri" href="https://wa.me/34625771048">Message me on WhatsApp</a><button class="btn" type="button" id="copiar1">Copy my email</button></div>
+    </div>
+    <dl class="vias">
+      <div><dt>Email</dt><dd id="mail">jazmin@holaasistia.com</dd><button class="btn copiar" type="button" id="copiar2">Copy</button></div>
+      <div><dt>WhatsApp</dt><dd><a href="https://wa.me/34625771048">+34 625 771 048</a></dd><span></span></div>
+      <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/jazbedoya/">@jazbedoya</a></dd><span></span></div>
+      <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/jazm%C3%ADn-bedoya-a9000722a">Jazmín Bedoya</a></dd><span></span></div>
+      <div><dt>GitHub</dt><dd><a href="https://github.com/jazbedoya">github.com/jazbedoya</a></dd><span></span></div>
+      <div><dt>Upwork</dt><dd><a href="https://www.upwork.com/freelancers/~01a57377f8bc20ebcb">Upwork profile</a></dd><span></span></div>
+    </dl>
+  </div>
+</section>
+<footer class="pie"><div class="wrap"><span>© 2026 Jazmín Bedoya · Málaga, Spain</span><span>Designed and built with AI agents</span></div></footer>
+
+<!-- Barra inferior y cursores de agentes -->
+<style>
+.barra{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:50;display:flex;align-items:center;gap:12px;padding:6px 6px 6px 16px;border-radius:999px;background:rgba(110,90,78,.92);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.14);font:500 12px var(--m);color:#f1e6de;white-space:nowrap}
+.barra .vivo::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#e9bba8;margin-right:8px;box-shadow:0 0 0 3px rgba(233,187,168,.3)}
+.barra .sep{width:1px;height:18px;background:rgba(255,255,255,.25)}
+.barra a{background:var(--accb);color:#fff;text-decoration:none;font:600 13px Inter,sans-serif;padding:10px 16px;border-radius:999px}
+@media(max-width:480px){.barra .lugar,.barra .sep,.barra .ext{display:none}.barra{gap:10px}}
+.barra{transition:transform .35s ease,opacity .35s ease}
+.barra.oculta{transform:translate(-50%,140%);opacity:0;pointer-events:none}
+.cur{position:fixed;left:0;top:0;z-index:40;}
+.cur{pointer-events:none;transition:opacity .3s ease;display:flex;align-items:flex-start;gap:2px;will-change:transform}
+.cur svg{width:16px;height:16px;flex:none;margin-top:-2px}
+.cur span{font:600 11px/1 Inter,sans-serif;color:#3b2c25;box-shadow:0 4px 12px -6px rgba(59,44,37,.5);padding:5px 8px;border-radius:6px;margin-top:10px;white-space:nowrap}
+.obra{opacity:0}
+.obra.dibujando{opacity:1}
+.obra.hecha{opacity:1;transition:opacity .3s ease}
+.marco{position:fixed;left:0;top:0;z-index:39;pointer-events:none;border:1.5px solid var(--acc);border-radius:2px;transition:opacity .4s ease}
+.marco i{position:absolute;width:7px;height:7px;background:var(--panel);border:1.5px solid var(--acc)}
+.marco i:nth-child(1){left:-4px;top:-4px}.marco i:nth-child(2){right:-4px;top:-4px}.marco i:nth-child(3){left:-4px;bottom:-4px}.marco i:nth-child(4){right:-4px;bottom:-4px}
+@media (prefers-reduced-motion:reduce){.cur,.marco{display:none}.obra{opacity:1}}
+</style>
+<div class="barra" role="note"><span class="vivo"><span id="nag">8</span><span class="ext"> AI</span> agents at work</span><span class="sep"></span><span class="lugar">Málaga · remote</span><a href="#contacto">Let’s talk</a></div>
+<div id="cursores" aria-hidden="true"></div>
+
+<script>
+{
+const P = [
+ {t:'AsistIA', q:'AI assistant for small businesses', st:'Live', on:1, img:'asistia', alt:'AsistIA website with a sample chat for a real estate agency',
+  p:'Small businesses lose customers by replying late, and they type the same answers on WhatsApp all day.',
+  h:['Answers on the website and on WhatsApp using each business’s documents, and cites the document and the page.','If the answer isn’t in the documents, it says so and alerts a person.','Each company’s data is isolated, servers are in the EU, and daily backups are restored to check them.','Less than $0.002 per conversation.'],
+  s:['Python','FastAPI','PostgreSQL + pgvector','Redis','Claude','Gemini','WhatsApp Business API','Next.js','Railway','Vercel'],
+  u:[['holaasistia.com/chat','https://holaasistia.com/chat'],['holaasistia.com','https://holaasistia.com']]},
+ {t:'Course platform', q:'Selling online courses with automatic payments and invoices', st:'Live · since Dec. 2026', on:1, img:'cursos', alt:'Sales page of the course Your business on Google and ChatGPT in 7 steps',
+  p:'Selling a course with no manual steps: grant access on payment, invoice with VAT and remove access after a refund.',
+  h:['Sales page and checkout with card, Apple Pay and Google Pay on Stripe.','Only Stripe’s signed webhook grants access; VAT invoice per country and a credit note after a refund.','Student area with 7 videos subtitled in Spanish and English.','600 automated tests; verified with a real payment and a real refund.'],
+  s:['Next.js','React','TypeScript','Drizzle','PostgreSQL (Neon)','Stripe','Mux','Resend','Playwright','Vitest','Netlify'],
+  u:[['cursos.holaasistia.com','https://cursos.holaasistia.com']]},
+ {t:'Enerjet', q:'Website, savings simulator, videos and a presentation for a client', st:'Client · live', on:1, img:'enerjet', alt:'Home page of enerjet.es: save diesel fuel without modifying your engines',
+  p:'Explaining a technical diesel saving to fleet managers who want numbers, and making sure no trial request gets lost.',
+  h:['Simulator with 6 types of equipment: first-year and 5-year profit, liters saved and CO2 avoided.','Spain’s CAE energy-saving certificates explained in three steps and calculated with the customer’s data.','3 forms that reach the owner’s inbox with what each customer calculated, in Spanish and English.','Reels for Spain, Paraguay, Argentina and in English, plus an interactive presentation with a QR code for meetings.'],
+  s:['WordPress','JavaScript','Contact Form 7','FluentSMTP','Google Analytics','ffmpeg','AI voices'],
+  u:[['enerjet.es','https://enerjet.es']]},
+ {t:'RutaReparto', q:'Route app for delivery drivers', st:'Live', on:1, img:'reparto', alt:'Three RutaReparto screens: scanning delivery notes, next delivery and the daily report',
+  p:'Drivers sort their delivery notes by hand and, at the end of the day, nobody really knows what was delivered and what wasn’t.',
+  h:['The driver photographs the delivery notes; the app reads the addresses and orders the route with estimated times per shift.','Driver screen: next delivery, navigation with Google Maps, and marking each one delivered or not delivered with a reason.','Daily report as a PDF to send on WhatsApp, with no customer names or phone numbers.','The server stores no photos, addresses or phone numbers.'],
+  s:['JavaScript','Node.js','Tesseract (OCR)','OpenStreetMap + OSRM','CartoCiudad','Google Maps','jsPDF','Render'],
+  u:[['rutareparto.onrender.com','https://rutareparto.onrender.com']]},
+ {t:'Paraguay Nos Ayudamos', q:'Free community app for flood emergencies', st:'Live · free', on:1, img:'paraguay', alt:'Three Paraguay Nos Ayudamos screens: home with emergency numbers, forum and offering help',
+  p:'In an emergency, information is scattered: phone numbers, shelters, news and who needs what.',
+  h:['Emergency numbers, news with source and time, and a map of shelters, health centers and donation points.','Forms to ask for and offer help, and a notice board where posts are deleted after 48 hours.','Guides that work offline, and no passwords or bank details are ever asked for.'],
+  s:['HTML, CSS and JavaScript','Supabase','Service worker (offline)','GitHub Pages'],
+  u:[['paraguaynosayudamos.github.io','https://paraguaynosayudamos.github.io']]},
+ {t:'Foresca', q:'Rental contracts and a chat over their own data', st:'Client · in use since Nov. 2026', on:1, img:'', alt:'',
+  p:'Renewing rental contracts by hand from their template, and searching for rates across many documents.',
+  h:['AsistIA prepares the renewed contract from their template, and the email to sign it.','Nothing is sent until someone on the team presses “Send”.','The team asks about rates and rooms, and the answer comes from their documents.'],
+  s:['AsistIA','Python','PostgreSQL + pgvector','Claude'],
+  u:[], priv:'Client’s private dashboard'},
+ {t:'Finca Las Rocas', q:'Website for selling plots of land', st:'Proposal · sample data', on:1, img:'lotes', alt:'Colored plots drawn over a drone photo of an estate',
+  p:'Selling plots on WhatsApp with loose photos: buyers can’t see where each plot is or what it costs.',
+  h:['Interactive map with all 79 plots: one tap shows the size, the price and whether it’s available, reserved or sold.','360° view from the land, with signs on the available plots.','Directions, how to buy in installments, and visits arranged on WhatsApp. The demo is in Spanish.'],
+  s:['JavaScript','Canvas','Satellite and drone imagery','360° view','Vercel'],
+  u:[['propuesta-lotes-jb.vercel.app','https://propuesta-lotes-jb.vercel.app/']]},
+ {t:'AI videos', q:'Reels and a video for investors', st:'Published on Instagram', on:1, img:'videos', alt:'Covers of the Enerjet, Agro Digital and AsistIA videos',
+  p:'Explaining a product in 30 to 90 seconds to someone who is scrolling, in their language and their currency.',
+  h:['Enerjet in four versions: Spain, English, Paraguay in guaraníes and Argentina in pesos.','Investor video for Agro Digital, a wholesale marketplace.','Reels for AsistIA, RutaReparto and Paraguay Nos Ayudamos with an AI voice and word-by-word subtitles.'],
+  s:['Canvas','Playwright','ffmpeg','Python','AI voices','Metricool'],
+  u:[['@hola.asistia on Instagram','https://www.instagram.com/hola.asistia/']]}
+];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const foresca = `<div class="mock"><div class="q">Renew the contract for room 4 for one more year.</div><div class="a">Done with your template. Here are the contract and the signing email for you to review.</div><div class="doc"><span>Contract · Room 4 · draft</span><b>Send</b></div><small>Recreated with sample data: the real dashboard is private.</small></div>`;
+const carril = document.getElementById('carril');
+carril.innerHTML = P.map((x, i) => `<article class="card" aria-label="${esc(x.t)}">
+  <div class="im">${x.img ? `<img src="img/${x.img}.webp" alt="${esc(x.alt)}" loading="lazy">` : foresca}<span class="estado${x.on ? ' on' : ''}">${esc(x.st)}</span></div>
+  <div class="cu">
+    <div class="nt"><span class="n">${String(i + 1).padStart(2, '0')}</span><h3>${esc(x.t)}</h3></div>
+    <p class="que">${esc(x.q)}</p>
+    <dl><div><dt>The problem</dt><dd>${esc(x.p)}</dd></div>
+    <div><dt>What I did</dt><dd><ul>${x.h.map(l => `<li>${esc(l)}</li>`).join('')}</ul></dd></div>
+    <div><dt>Stack</dt><dd class="tags">${x.s.map(s => `<span>${esc(s)}</span>`).join('')}</dd></div></dl>
+    <div class="ir">${x.u.map(([l, h]) => `<a href="${esc(h)}">${esc(l)} ↗</a>`).join('')}${x.priv ? `<span>${esc(x.priv)}</span>` : ''}</div>
+  </div></article>`).join('');
+const paso = d => { const c = carril.querySelector('.card'); carril.scrollBy({left: d * (c.offsetWidth + 18), behavior: 'smooth'}); };
+document.getElementById('prev').addEventListener('click', () => paso(-1));
+document.getElementById('next').addEventListener('click', () => paso(1));
+const cuenta = document.getElementById('cuenta'), total = String(P.length).padStart(2, '0');
+const marca = () => { const c = carril.querySelector('.card'); const i = Math.round(carril.scrollLeft / (c.offsetWidth + parseFloat(getComputedStyle(carril).columnGap || 18))); cuenta.innerHTML = `<b>${String(Math.min(P.length, i + 1)).padStart(2, '0')}</b> / ${total}`; };
+carril.addEventListener('scroll', () => requestAnimationFrame(marca), {passive: true}); marca();
+carril.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); paso(1); } if (e.key === 'ArrowLeft') { e.preventDefault(); paso(-1); } });
+
+const G = [
+ ['Customers answered at any hour','Your assistant replies on your website and on WhatsApp using your documents, even at 11:40 pm.','Seen in AsistIA'],
+ ['Nothing goes out without your click','Contracts, emails and messages wait until you press “Send”.','Seen in Foresca'],
+ ['No request gets lost','Every form reaches your inbox with what the customer calculated or asked for.','Seen in Enerjet'],
+ ['Payments that never fail silently','Payment, access, VAT invoice and refund are automatic and tested with real money.','Seen in the course platform'],
+ ['Costs you can afford','Free plans where possible, and cents per conversation where not.','Seen in the course platform and AsistIA'],
+ ['Tested before delivery','Tests on every change, and backups that are restored to check them.','Seen in AsistIA and the course platform'],
+ ['Your product, explained','Videos, presentations and calculators your customers understand in seconds.','Seen in Enerjet'],
+ ['Your data stays yours','Servers in the EU, and each company’s data kept apart from the rest.','Seen in AsistIA']
+];
+document.getElementById('gana').innerHTML = G.map(([t, p, v]) => `<article><h3>${esc(t)}</h3><p>${esc(p)}</p><small>${esc(v)}</small></article>`).join('');
+
+const barra = document.querySelector('.barra'), ctas = document.querySelector('.hero .ctas');
+if (matchMedia('(max-width: 820px)').matches && 'IntersectionObserver' in window) {
+  barra.classList.add('oculta');
+  const io = new IntersectionObserver(([e]) => barra.classList.toggle('oculta', e.isIntersecting || e.boundingClientRect.top > 0));
+  io.observe(ctas);
+}
+const mail = document.getElementById('mail').textContent;
+const copia = async b => { const o = b.textContent; try { await navigator.clipboard.writeText(mail); b.textContent = 'Copied'; } catch (e) { const r = document.createRange(); r.selectNodeContents(document.getElementById('mail')); const s = getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = 'Selected: copy it'; } setTimeout(() => b.textContent = o, 2200); };
+['copiar1', 'copiar2'].forEach(id => document.getElementById(id).addEventListener('click', e => copia(e.currentTarget)));
+
+/* Cursores de agentes: al bajar, «construyen» cada bloque que entra en pantalla
+   (lo dibujan de una esquina a la otra) y después se apartan a un hueco sin texto. */
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+  const A = [['Claude Code','#e9bba8'],['Tests','#d8c1b0'],['RAG','#f0d2c4'],['Stripe','#d6a7a0'],['Backups','#e6c9bd'],['AI voice','#cdb3a2'],['Deploy','#efc6b6'],['SEO','#dcb7a8']];
+  const movil = innerWidth < 700;
+  const n = movil ? 4 : A.length;
+  document.getElementById('nag').textContent = A.length;
+  const box = document.getElementById('cursores');
+  const OCUPA = 'p:not(.word),h1,h2,h3,h4,h5,li,a,button,img,svg,input,label,dt,dd,dl,table,figure,article,nav,.barra,.mock,.foto,.ctas,.flechas,.tags,.stack,.marco';
+  const conTexto = el => [...el.childNodes].some(t => t.nodeType === 3 && t.textContent.trim());
+  const libre = (x, y, w, h) => {
+    if (x < 6 || y < 6 || x + w > innerWidth - 6 || y + h > innerHeight - 6) return false;
+    for (const fx of [.04, .5, .96]) for (const fy of [.08, .92]) {
+      const el = document.elementFromPoint(x + w * fx, y + h * fy);
+      if (!el || el.closest(OCUPA) || conTexto(el)) return false;
+    }
+    return true;
+  };
+  const suave = t => t < .5 ? 2 * t * t : 1 - Math.pow(-2 * t + 2, 2) / 2;
+  const C = [];
+  const busca = c => {
+    let mejor = null, coste = 1e9;
+    const salto = movil ? 90 : 170;
+    for (let i = 0; i < 40; i++) {
+      const x = 8 + Math.random() * (innerWidth - c.bw - 16), y = 60 + Math.random() * (innerHeight - c.bh - 130);
+      if (C.some(o => o !== c && Math.abs(o.tx - x) < o.bw + 10 && Math.abs(o.ty - y) < o.bh + 6)) continue;
+      if (!libre(x - 6, y - 6, c.bw + 12, c.bh + 12)) continue;
+      const k = Math.abs(Math.hypot(x - c.x, y - c.y) - salto);
+      if (k < coste) { coste = k; mejor = [x, y]; }
+    }
+    return mejor;
+  };
+  A.slice(0, n).forEach(([t, col]) => {
+    const el = document.createElement('div'); el.className = 'cur';
+    el.innerHTML = `<svg viewBox="0 0 16 16"><path d="M1 1l5.5 13 2-5.5L14 6.5z" fill="${col}" stroke="#3b2c25" stroke-width="1"/></svg><span style="background:${col}">${t}</span>`;
+    el.style.opacity = 0;
+    box.appendChild(el);
+    const c = {el, bw: el.offsetWidth, bh: el.offsetHeight, x: innerWidth / 2, y: innerHeight / 2, tx: -999, ty: -999, op: 0, espera: 0, quieto: 1e9, s: .05 + Math.random() * .04, obra: null};
+    C.push(c);
+    const t0 = busca(c); if (t0) { [c.x, c.y] = [c.tx, c.ty] = t0; c.op = 1; }
+  });
+
+  // Bloques que se construyen al entrar en pantalla (la portada se ve desde el principio).
+  const OBRA = 'h2,h3,p,li,article,dl,figure,.flechas,.github,.tray';
+  const cola = [];
+  const termina = b => { b.classList.remove('dibujando'); b.classList.add('hecha'); b.style.clipPath = ''; b.dataset.obra = 'ok'; };
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    const b = e.target;
+    if (e.isIntersecting) { b.dataset.obra = 'cola'; cola.push({b, t: performance.now()}); io.unobserve(b); }
+    else if (e.boundingClientRect.bottom < 0) { termina(b); io.unobserve(b); }
+  }), {rootMargin: '0px 0px -8% 0px'});
+  document.querySelectorAll('section').forEach(s => s.querySelectorAll(OBRA).forEach(b => {
+    const pa = b.parentElement.closest(OBRA);
+    if ((pa && s.contains(pa)) || !b.offsetHeight) return;
+    b.classList.add('obra'); b.dataset.obra = 'pend'; io.observe(b);
+  }));
+  const marco = () => { const m = document.createElement('div'); m.className = 'marco'; m.innerHTML = '<i></i><i></i><i></i><i></i>'; document.body.appendChild(m); return m; };
+  const quitaMarco = m => { setTimeout(() => { m.style.opacity = 0; setTimeout(() => m.remove(), 450); }, 300); };
+
+  const reparte = now => {
+    for (let i = 0; i < cola.length; i++) {
+      const {b, t} = cola[i];
+      const r = b.getBoundingClientRect();
+      const fuera = r.bottom < 0 || r.top > innerHeight;
+      const libres = C.filter(c => !c.obra);
+      if (fuera || (!libres.length && now - t > 700)) { termina(b); cola.splice(i--, 1); continue; }
+      if (!libres.length) break;
+      const c = libres.reduce((a, o) => Math.hypot(o.x - r.left, o.y - r.top) < Math.hypot(a.x - r.left, a.y - r.top) ? o : a);
+      const d = Math.hypot(c.x - r.left, c.y - r.top);
+      c.obra = {b, fase: 'vuelo', t0: now, x0: c.x, y0: c.y, dur: 220 + Math.min(260, d * .35), m: null};
+      c.op = 1;
+      cola.splice(i--, 1);
+    }
+  };
+
+  let last = 0, rev = 0;
+  const tick = now => {
+    const dt = Math.min(64, now - (last || now)); last = now;
+    rev += dt; const mira = rev > 140; if (mira) rev = 0;
+    reparte(now);
+    for (const c of C) {
+      const o = c.obra;
+      if (o) {
+        const r = o.b.getBoundingClientRect();
+        if (o.fase === 'vuelo') {
+          const p = Math.min(1, (now - o.t0) / o.dur), e = suave(p);
+          c.x = o.x0 + (r.left - 1 - o.x0) * e; c.y = o.y0 + (r.top + 1 - o.y0) * e;
+          if (p >= 1) { o.fase = 'dibujo'; o.t0 = now; o.dur = 300 + Math.min(380, Math.hypot(r.width, Math.min(r.height, innerHeight)) * .35); o.m = marco(); o.b.classList.add('dibujando'); }
+        } else {
+          const p = Math.min(1, (now - o.t0) / o.dur), e = 1 - Math.pow(1 - p, 3);
+          const fx = r.right, fy = Math.min(r.bottom, innerHeight - 70);
+          const px = r.left + (fx - r.left) * e, py = r.top + (Math.max(fy, r.top + 12) - r.top) * e;
+          o.b.style.clipPath = `inset(0 ${Math.max(0, r.right - px)}px ${Math.max(0, r.bottom - py)}px 0)`;
+          o.m.style.transform = `translate(${r.left | 0}px,${r.top | 0}px)`;
+          o.m.style.width = Math.max(0, px - r.left) + 'px'; o.m.style.height = Math.max(0, py - r.top) + 'px';
+          c.x = Math.min(px - 1, innerWidth - c.bw - 4); c.y = Math.min(py - 1, innerHeight - c.bh - 60);
+          if (p >= 1) { termina(o.b); quitaMarco(o.m); c.obra = null; c.tx = c.x; c.ty = c.y; c.quieto = 1e9; }
+        }
+      } else {
+        const dx = c.tx - c.x, dy = c.ty - c.y, d = Math.hypot(dx, dy);
+        if (d < 1.5) {
+          c.quieto += dt;
+          // Al bajar la página el texto se mueve debajo: si ahora tapa algo, se aparta.
+          if (mira && !libre(c.x - 3, c.y - 3, c.bw + 6, c.bh + 6)) c.quieto = 1e9;
+          if (c.quieto > c.espera) {
+            const t = busca(c);
+            if (t) { [c.tx, c.ty] = t; c.op = 1; } else c.op = 0;
+            c.quieto = 0; c.espera = 900 + Math.random() * 2400;
+          }
+        } else {
+          const k = Math.min(1, dt * (c.s / d + .0045));
+          c.x += dx * k; c.y += dy * k;
+          // De camino, si pasa por encima de texto se vuelve casi transparente.
+          if (mira && c.op) c.op = libre(c.x, c.y, c.bw, c.bh) ? 1 : .2;
+        }
+      }
+      c.el.style.opacity = c.op;
+      c.el.style.transform = `translate(${c.x | 0}px,${c.y | 0}px)`;
+    }
+    requestAnimationFrame(tick);
+  };
+  requestAnimationFrame(tick);
+}
+}
+</script>
+</body>
+</html>
