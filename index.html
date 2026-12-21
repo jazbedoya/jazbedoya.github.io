@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Jazmín Bedoya · Portafolio</title>
+<meta name="description" content="Jazmín Bedoya, ingeniera backend y de IA en Málaga. Analizo las tareas que repites en tu negocio y las automatizo con IA: asistentes, pagos y webs que trabajan solos.">
+<link rel="canonical" href="https://jazbedoya.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:url" content="https://jazbedoya.github.io/">
+<meta property="og:title" content="Jazmín Bedoya · Ingeniera backend y de IA">
+<meta property="og:description" content="Analizo las tareas que repites en tu negocio y las automatizo con IA. Mira los proyectos en marcha.">
+<meta property="og:image" content="https://jazbedoya.github.io/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f1e6de">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Jazmín Bedoya","jobTitle":"Ingeniera backend y de IA","url":"https://jazbedoya.github.io/","image":"https://jazbedoya.github.io/img/foto.webp","address":{"@type":"PostalAddress","addressLocality":"Málaga","addressCountry":"ES"},"sameAs":["https://github.com/jazbedoya","https://www.linkedin.com/in/jazm%C3%ADn-bedoya-a9000722a","https://www.upwork.com/freelancers/~01a57377f8bc20ebcb","https://www.instagram.com/jazbedoya/"]}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@1&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+[hidden]{display:none!important}img{max-width:100%}
+:root{color-scheme:light;--bg:#f1e6de;--bg2:#e8d8cc;--panel:#fbf6f2;--panel2:#f3e9e2;--line:#dcc8bb;--ink:#3b2c25;--body:#4f3e35;--mute:#7a6457;--mocha:#6e5a4e;--acc:#b76e79;--accd:#97525e;--accb:#a35a66;--acc2:#c98e7e;--sel:#b76e79;
+--rg:linear-gradient(115deg,#e9bba8 0%,#c98e7e 38%,#b76e79 62%,#dcab9b 100%);
+--d:'Anton',Impact,'Arial Narrow',sans-serif;--m:'JetBrains Mono',ui-monospace,Menlo,monospace;--s:'Instrument Serif',Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{font-family:var(--d);font-weight:400;line-height:.95;margin:0;letter-spacing:.005em;text-transform:uppercase;text-wrap:balance}
+.wrap{max-width:1240px;margin:0 auto;padding-inline:max(20px,env(safe-area-inset-left,0px)) max(20px,env(safe-area-inset-right,0px))}
+.lab{font:500 13px/1.3 var(--m);color:var(--accd)}
+.big{font-size:clamp(48px,8.5vw,120px)}
+.big em{font-style:normal;display:block;width:fit-content;margin-top:-.04em;padding-top:.12em;background:var(--rg);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 20px;border-radius:999px;font:600 15px Inter,sans-serif;text-decoration:none;border:1px solid var(--line);background:var(--panel2);color:var(--ink);cursor:pointer}
+.btn.pri{background:var(--accb);border-color:var(--accb);color:#fff}
+.btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--accd);outline-offset:3px}
+section{padding-block:clamp(72px,10vw,130px)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<!-- Navegación -->
+<style>
+.nav{position:fixed;top:calc(12px + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);z-index:50;display:flex;align-items:center;gap:6px;padding:6px;border-radius:999px;background:rgba(110,90,78,.9);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.14)}
+.nav .logo{width:38px;height:38px;border-radius:50%;background:var(--rg);color:#3b2c25;display:grid;place-items:center;font:20px var(--d);text-decoration:none}
+.nav a.l{font-size:14px;text-decoration:none;color:#ead9cd;padding:8px 12px;border-radius:999px}
+.nav a.l:hover{color:#fff;background:rgba(255,255,255,.12)}
+@media(max-width:560px){.nav a.l.op{display:none}}
+</style>
+<nav class="nav" aria-label="Secciones">
+  <a class="logo" href="#inicio" aria-label="Inicio">JB</a>
+  <a class="l op" href="#inicio">Inicio</a>
+  <a class="l" href="#trabajos">Trabajos</a>
+  <a class="l op" href="#sobre-mi">Sobre mí</a>
+  <a class="l" href="#contacto">Contacto</a>
+</nav>
+
+<!-- Portada -->
+<style>
+.hero{position:relative;min-height:100svh;padding:0;overflow:hidden;display:flex;align-items:flex-end}
+.hero .word{position:absolute;left:50%;top:clamp(70px,9vw,96px);transform:translateX(-50%);font:clamp(60px,23vw,380px)/.82 var(--d);letter-spacing:-.01em;white-space:nowrap;margin:0;
+ background:linear-gradient(180deg,#e2ae9b 0%,#c98e7e 32%,#b76e79 55%,rgba(183,110,121,.08) 92%);-webkit-background-clip:text;background-clip:text;color:transparent;user-select:none}
+.hero .foto{position:absolute;right:max(2vw,calc(50% - 600px));bottom:0;width:min(40vw,500px);aspect-ratio:900/1368;
+ -webkit-mask-image:linear-gradient(180deg,#000 80%,transparent 100%);mask-image:linear-gradient(180deg,#000 80%,transparent 100%)}
+.hero .foto img{width:100%;height:100%;display:block;position:relative}
+.hero .foto::before{content:"";position:absolute;left:50%;top:14%;width:92%;aspect-ratio:1;transform:translateX(-50%);border-radius:50%;background:radial-gradient(circle at 35% 30%,#f6dccf 0%,#e2b2a1 45%,rgba(201,142,126,.0) 72%)}
+.hero .txt{position:relative;z-index:2;padding-bottom:clamp(90px,12vh,140px);max-width:560px}
+.hola{font:italic clamp(24px,3vw,34px)/1 var(--s);color:var(--ink);margin:0 0 6px}
+.nombre{position:relative;display:inline-block;font:clamp(64px,9vw,128px)/.88 var(--d);text-transform:uppercase;margin:0}
+.nombre b{color:var(--acc);font-weight:400}
+.rol{font:clamp(22px,2.6vw,34px)/1 var(--d);text-transform:uppercase;margin:22px 0 18px;color:var(--ink)}
+.rol span{color:var(--acc)}
+.hero p.intro{color:var(--body);max-width:46ch;margin:0 0 26px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:10px}
+.selbox{position:absolute;inset:-10px -14px;border:1.5px solid var(--sel);pointer-events:none}
+.selbox i{position:absolute;width:9px;height:9px;background:var(--panel);border:1.5px solid var(--sel)}
+.selbox i:nth-child(1){left:-5px;top:-5px}.selbox i:nth-child(2){right:-5px;top:-5px}.selbox i:nth-child(3){left:-5px;bottom:-5px}.selbox i:nth-child(4){right:-5px;bottom:-5px}
+.selbox span{position:absolute;left:calc(100% + 10px);top:50%;transform:translateY(-50%);background:var(--accb);color:#fff;font:500 11px/1 var(--m);padding:5px 7px;border-radius:3px;white-space:nowrap}
+@media(max-width:820px){
+ .hero{align-items:flex-end;min-height:auto;padding-top:calc(clamp(96px,26vw,200px) + env(safe-area-inset-top,0px))}
+ .hero .word{top:calc(64px + env(safe-area-inset-top,0px))}
+ .hero .foto{position:relative;right:auto;margin:0 auto -50px;width:min(76vw,400px);display:block}
+ .hero .wrap{display:flex;flex-direction:column}
+ .hero .txt{padding-bottom:118px;max-width:none}
+ .selbox span{display:none}
+ .hero p.intro{font-size:16.5px}
+ .hero .ctas{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+ .hero .ctas .btn{justify-content:center;padding:0 12px}
+ .hero .ctas .lg{display:none}
+}
+</style>
+<header class="hero" id="inicio">
+  <p class="word" aria-hidden="true">PORTFOLIO</p>
+  <div class="wrap" style="width:100%">
+    <div class="foto"><img src="img/foto.webp" alt="Retrato de Jazmín Bedoya sonriendo"></div>
+    <div class="txt">
+      <p class="hola">Hola, soy</p>
+      <h1 class="nombre">Jazmín<br>Bedoya<b>.</b><span class="selbox" aria-hidden="true"><i></i><i></i><i></i><i></i><span>nombre · ingeniera</span></span></h1>
+      <p class="rol">Ingeniera backend <span>&amp; de IA</span></p>
+      <p class="intro">Analizo cómo trabaja tu negocio, encuentro las tareas que repites cada día (contestar los mismos mensajes, copiar datos a mano, revisar pagos y facturas) y las automatizo con IA. Tú ganas tiempo para lo que de verdad hace crecer tu negocio, y yo lo construyo con el cuidado de quien pasó tres años haciendo software para banca. Desde Málaga, en remoto, en español e inglés.</p>
+      <div class="ctas"><a class="btn pri" href="#trabajos">Ver trabajos</a><a class="btn" href="https://wa.me/34625771048"><span class="lg">Escríbeme por</span>WhatsApp</a></div>
+    </div>
+  </div>
+  <div id="cursores-hero" aria-hidden="true"></div>
+</header>
+
+<!-- Trabajos -->
+<style>
+.tr-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:36px}
+.tr-head p{color:var(--mute);max-width:44ch;margin:12px 0 0}
+.flechas{display:flex;gap:8px;align-items:center}
+.cuenta{font:500 13px var(--m);color:var(--mute);min-width:64px;text-align:center}
+.cuenta b{color:var(--ink);font-weight:500}
+@media(max-width:600px){.tr-head{margin-bottom:22px}.flechas{width:100%;justify-content:space-between}.carril{gap:12px}.card .cu{padding:20px 18px 22px}.card h3{font-size:30px}.card .n{font-size:38px}}
+.flechas button{width:48px;height:48px;border-radius:50%;border:1px solid var(--line);background:var(--panel2);color:var(--ink);font-size:20px;cursor:pointer}
+.flechas button:hover{border-color:var(--accb);color:var(--accb)}
+.carril{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px max(20px,calc(50% - 600px)) 24px;scrollbar-width:thin;scrollbar-color:var(--acc2) transparent}
+.card{flex:0 0 min(560px,86vw);scroll-snap-align:center;background:var(--panel);box-shadow:0 18px 40px -28px rgba(110,90,78,.55);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column}
+.card .im{aspect-ratio:16/10;background:var(--panel2);position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+.card .im img{width:100%;height:100%;object-fit:cover;display:block}
+.card .estado{position:absolute;left:14px;top:14px;white-space:nowrap;max-width:calc(100% - 28px);overflow:hidden;text-overflow:ellipsis;font:500 12px/1 var(--m);padding:7px 10px;border-radius:999px;background:rgba(251,246,242,.94);border:1px solid var(--line);color:var(--ink)}
+.card .estado.on::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--acc);margin-right:7px;vertical-align:1px}
+.card .cu{padding:22px 24px 24px;display:flex;flex-direction:column;gap:14px;flex:1}
+.card .nt{display:flex;align-items:baseline;gap:14px}
+.card .n{font:44px/1 var(--d);background:var(--rg);-webkit-background-clip:text;background-clip:text;color:transparent}
+.card h3{font-size:clamp(30px,3.4vw,40px)}
+.card .que{color:var(--ink);margin:0;font-weight:500}
+.card dl{margin:0;display:grid;gap:12px}
+.card dt{font:500 12px var(--m);color:var(--accd);margin-bottom:3px}
+.card dd{margin:0;color:var(--body);font-size:15px}
+.card ul{margin:0;padding-left:18px;display:grid;gap:5px}
+.card li::marker{color:var(--acc)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span{font:500 12px/1 var(--m);padding:7px 9px;border:1px solid var(--line);border-radius:7px;color:var(--body);background:var(--panel2)}
+.card .ir{margin-top:auto;padding-top:6px;display:flex;flex-wrap:wrap;gap:8px}
+.card .ir a{font:500 14px var(--m);color:var(--accd);text-decoration:none;border-bottom:1px solid rgba(151,82,94,.4)}
+.card .ir a:hover{border-color:var(--accd)}
+.card .ir span{font:500 13px var(--m);color:var(--mute)}
+.mock{height:100%;padding:26px;display:grid;align-content:center;gap:10px;background:#efe2d8;color:#3b2c25;font-size:14px}
+.mock .q{justify-self:end;background:var(--mocha);color:#f6ece5;padding:10px 14px;border-radius:14px 14px 4px 14px;max-width:80%}
+.mock .a{justify-self:start;background:#fff;padding:10px 14px;border-radius:14px 14px 14px 4px;max-width:85%;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.mock .doc{display:flex;justify-content:space-between;gap:10px;background:#fff;border:1px solid #d8d0c3;border-radius:10px;padding:10px 12px;font:500 12px var(--m)}
+.mock .doc b{background:var(--accb);color:#fff;padding:4px 8px;border-radius:6px;font-weight:600}
+.mock small{font:500 11px var(--m);color:#6b6459}
+.github{margin-top:26px;display:grid;gap:6px;color:var(--mute);font-size:15px}.github p{margin:0}
+.github a{color:var(--ink)}
+</style>
+<section id="trabajos">
+  <div class="wrap">
+    <div class="tr-head">
+      <div>
+        <p class="lab">Trabajos seleccionados · 2026</p>
+        <h2 class="big">Trabajo que<em>funciona.</em></h2>
+        <p>Cada tarjeta dice qué problema resuelve, qué hice, con qué stack y dónde verlo. Los enlaces abren la versión pública.</p>
+      </div>
+      <div class="flechas"><button type="button" id="prev" aria-label="Trabajo anterior">←</button><span class="cuenta" id="cuenta" aria-live="polite"><b>01</b> / 08</span><button type="button" id="next" aria-label="Trabajo siguiente">→</button></div>
+    </div>
+  </div>
+  <div class="carril" id="carril" tabindex="0" aria-label="Trabajos, desliza para ver más"></div>
+  <div class="wrap">
+    <div class="github"><p class="lab" style="color:var(--mute);margin:0">Más en GitHub</p>
+      <p><a href="https://github.com/jazbedoya/asistente-legal-rag">asistente-legal-rag</a> · RAG para preguntar por contratos de alquiler. Python, LangChain, Gemini y Chroma.</p>
+      <p><a href="https://github.com/jazbedoya/micro-task-app">micro-task-app</a> · Gestor de tareas: API con JWT y 21 pruebas, Docker y 9 manifiestos de Kubernetes en GKE.</p></div>
+  </div>
+</section>
+
+<!-- Cifras y trayectoria -->
+<style>
+.cif{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(30px,5vw,70px);align-items:start}
+.nums{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 34px;margin-top:34px}
+.nums div{border-top:1px solid var(--line);padding-top:14px}
+.nums b{display:block;width:fit-content;font:clamp(40px,7vw,96px)/.95 var(--d);background:var(--rg);-webkit-background-clip:text;background-clip:text;color:transparent}
+.nums span{color:var(--body);font-size:15px}
+.tray{background:var(--panel);border:1px solid var(--line);border-radius:22px;padding:26px}
+.tray h3{font-size:26px;margin-bottom:6px}
+.tray ol{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:0}
+.tray li{display:grid;grid-template-columns:14px minmax(0,1fr);gap:14px;padding:14px 0;border-top:1px solid var(--line)}
+.tray li::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--acc);margin-top:7px}
+.tray li:first-child::before{box-shadow:0 0 0 4px rgba(183,110,121,.25)}
+.tray strong{display:block}
+.tray small{color:var(--mute);font-size:14px}
+@media(max-width:900px){.cif{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.nums{gap:22px 18px;margin-top:26px}.nums span{font-size:14px}.tray{padding:22px 18px}}
+</style>
+<section style="background:var(--bg2);border-block:1px solid var(--line)">
+  <div class="wrap cif">
+    <div>
+      <p class="lab">En números</p>
+      <h2 class="big">Hecho rápido.<em>En uso de verdad.</em></h2>
+      <div class="nums">
+        <div><b>600</b><span>pruebas automáticas protegen la plataforma de cursos: 355 unitarias y 245 en navegador.</span></div>
+        <div><b>0,002 $</b><span>o menos cuesta cada conversación de AsistIA.</span></div>
+        <div><b>3 años</b><span>de backend para banca y crédito antes de trabajar por mi cuenta.</span></div>
+        <div><b>5</b><span>proyectos con enlace público para que los pruebes tú.</span></div>
+      </div>
+    </div>
+    <aside class="tray" aria-label="Trayectoria">
+      <p class="lab">Trayectoria</p>
+      <h3>De la banca a los negocios pequeños</h3>
+      <ol>
+        <li><div><strong>Freelance · 2026 – hoy</strong><small>Asistentes con IA, pagos con Stripe y webs para negocios de España y Latinoamérica.</small></div></li>
+        <li><div><strong>DXC Technology · Backend</strong><small>Proyecto Crédit Agricole: microservicios FastAPI de notificaciones bancarias en Google Kubernetes Engine.</small></div></li>
+        <li><div><strong>Equifax · Desarrolladora</strong><small>Microservicio de puntuación de riesgo de crédito con Flask en Google Cloud.</small></div></li>
+      </ol>
+    </aside>
+  </div>
+</section>
+
+<!-- Sobre mí -->
+<style>
+.sobre .cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(24px,4vw,56px);margin-top:34px;font-size:18px;color:var(--body)}
+.sobre .cols p{margin:0}
+.sobre mark{background:rgba(201,142,126,.3);color:var(--ink);padding:0 3px;border-radius:3px}
+@media(max-width:760px){.sobre .cols{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="sobre" id="sobre-mi">
+  <div class="wrap">
+    <p class="lab">Sobre mí</p>
+    <h2 class="big">No solo código.<em>Código que se usa.</em></h2>
+    <div class="cols">
+      <p>Soy Jazmín Bedoya, ingeniera backend y de IA en Málaga. Antes de trabajar por mi cuenta construí servicios para banca y crédito, donde <mark>un error no se arregla con un «perdona»</mark>. Hoy aplico ese cuidado a negocios pequeños: asistentes que contestan por ti, cobros que no fallan en silencio y webs que traen clientes.</p>
+      <p>Trabajo con agentes de IA para construir rápido, y con pruebas automáticas y copias de seguridad que restauro para comprobarlas, para que lo rápido no se rompa. Hablo español e inglés y trabajo en remoto con España y Latinoamérica. También hago los vídeos y las presentaciones que explican lo que construyo.</p>
+    </div>
+  </div>
+</section>
+
+<!-- Herramientas y cómo trabajo -->
+<style>
+.herr{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(30px,5vw,70px);align-items:start}
+.stack{margin-top:30px;border-top:1px solid var(--line)}
+.stack div{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;padding:14px 0;border-bottom:1px solid var(--line)}
+.stack dt{font:500 13px var(--m);color:var(--accd);padding-top:3px}
+.stack dd{margin:0;color:var(--body)}
+.pasos{list-style:none;margin:30px 0 0;padding:0;display:grid;gap:14px}
+.pasos li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:16px 18px}
+.pasos b{font:34px/1 var(--d);background:var(--rg);-webkit-background-clip:text;background-clip:text;color:transparent}
+.pasos strong{display:block;margin-bottom:2px}
+.pasos span{color:var(--mute);font-size:15px}
+@media(max-width:900px){.herr{grid-template-columns:minmax(0,1fr)}.stack div{grid-template-columns:minmax(0,1fr);gap:4px}}
+</style>
+<section style="background:var(--bg2);border-block:1px solid var(--line)">
+  <div class="wrap herr">
+    <div>
+      <p class="lab">Herramientas</p>
+      <h2 style="font-size:clamp(40px,5vw,64px)">Con qué construyo</h2>
+      <dl class="stack">
+        <div><dt>IA</dt><dd>Claude, Gemini y OpenAI · RAG con pgvector y búsqueda híbrida · LangChain · llamadas a herramientas · MCP · Claude Code</dd></div>
+        <div><dt>Backend</dt><dd>Python con FastAPI y Flask · Node.js · PostgreSQL · Redis · Row-Level Security · Supabase</dd></div>
+        <div><dt>Web</dt><dd>Next.js · React · TypeScript · Drizzle · WordPress · HTML, CSS y JavaScript</dd></div>
+        <div><dt>Pagos</dt><dd>Stripe Checkout y webhooks firmados · facturas con IVA por país · Resend</dd></div>
+        <div><dt>Nube</dt><dd>Google Cloud y Kubernetes · Docker · Railway · Vercel · Netlify · Neon · Render · GitHub Pages</dd></div>
+        <div><dt>Calidad</dt><dd>Playwright · Vitest · pruebas en cada cambio · copias de seguridad restauradas y comparadas</dd></div>
+        <div><dt>Mapas y lectura</dt><dd>Tesseract (OCR) · OpenStreetMap y OSRM · CartoCiudad · Google Maps · jsPDF</dd></div>
+        <div><dt>Contenido</dt><dd>Vídeo con canvas, Playwright y ffmpeg · voces con IA · Google Analytics · Metricool</dd></div>
+      </dl>
+    </div>
+    <div>
+      <p class="lab">Cómo trabajo</p>
+      <h2 style="font-size:clamp(40px,5vw,64px)">De tu problema a algo que se usa</h2>
+      <ol class="pasos">
+        <li><b>01</b><div><strong>Entiendo qué te quita tiempo</strong><span>Y acordamos qué cifra tiene que mejorar: mensajes, horas, ventas o errores.</span></div></li>
+        <li><b>02</b><div><strong>Construyo con agentes de IA</strong><span>Rápido, pero con pruebas que fallan antes de arreglar y que se ejecutan en cada cambio.</span></div></li>
+        <li><b>03</b><div><strong>Lo pongo en marcha y lo mido</strong><span>Copia de seguridad antes de cada despliegue y comprobación en producción.</span></div></li>
+        <li><b>04</b><div><strong>Te dejo el control</strong><span>Nada sale a tus clientes sin tu clic, y te explico cómo leer tus datos.</span></div></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<!-- Lo que ganas -->
+<style>
+.gana{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:38px}
+.gana article{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:10px}
+.gana h3{font-size:26px;line-height:1.04}
+.gana p{margin:0;color:var(--body);font-size:15px}
+.gana small{margin-top:auto;font:500 12px var(--m);color:var(--accd)}
+@media(max-width:1000px){.gana{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.gana{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:calc(-1 * max(20px,env(safe-area-inset-left,0px)));padding:4px max(20px,env(safe-area-inset-left,0px)) 14px;scrollbar-width:none}
+ .gana article{flex:0 0 76vw;scroll-snap-align:center;min-height:210px}
+ .gana::-webkit-scrollbar{display:none}
+ .desliza{display:block!important}}
+.desliza{display:none;margin:14px 0 0;font:500 13px var(--m);color:var(--mute)}
+</style>
+<section id="ganas">
+  <div class="wrap">
+    <p class="lab">Para tu negocio</p>
+    <h2 class="big">Lo que ganas<em>conmigo.</em></h2>
+    <div class="gana" id="gana"></div>
+    <p class="desliza">Desliza para ver los 8 →</p>
+  </div>
+</section>
+
+<!-- Contacto -->
+<style>
+.cont{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(30px,5vw,70px);align-items:center}
+.cont p.t{color:#eadbd0;font-size:18px;max-width:44ch;margin:22px 0 26px}
+.vias{display:grid;gap:0;border-top:1px solid var(--line)}
+#contacto{background:var(--mocha);color:#f6ece5}#contacto .lab{color:#ecc0b1}#contacto .big{color:#f6ece5}
+#contacto .btn:not(.pri){background:rgba(255,255,255,.1);border-color:rgba(255,255,255,.28);color:#f6ece5}
+#contacto .vias{border-color:rgba(255,255,255,.2)}
+.vias div{display:grid;grid-template-columns:110px minmax(0,1fr) auto;gap:12px;align-items:center;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.2)}
+.vias dt{font:500 12px var(--m);color:#d9c3b6}
+.vias dd{margin:0;font-weight:500;overflow-wrap:anywhere}
+.vias a{text-decoration:none}
+.vias a:hover{color:#ecc0b1}
+.copiar{min-height:36px;padding:0 12px;font-size:13px}
+@media(max-width:860px){.cont{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.vias div{grid-template-columns:minmax(0,1fr) auto;gap:2px 12px}.vias dt{grid-column:1/-1}.vias dd{font-size:17px}
+ #contacto .big{font-size:clamp(52px,15vw,120px)}}
+.pie{padding:28px 0 110px;background:#5e4b40;color:#d9c3b6;font-size:14px}
+.pie .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+</style>
+<section id="contacto">
+  <div class="wrap cont">
+    <div>
+      <p class="lab">Contacto</p>
+      <h2 class="big">Trabajemos<em>juntos.</em></h2>
+      <p class="t">Cuéntame qué te quita tiempo en tu negocio y te digo cómo lo resolvería, en cuánto tiempo y cuánto costaría.</p>
+      <div style="display:flex;flex-wrap:wrap;gap:10px"><a class="btn pri" href="https://wa.me/34625771048">Escríbeme por WhatsApp</a><button class="btn" type="button" id="copiar1">Copiar mi correo</button></div>
+    </div>
+    <dl class="vias">
+      <div><dt>Correo</dt><dd id="mail">jazmin@holaasistia.com</dd><button class="btn copiar" type="button" id="copiar2">Copiar</button></div>
+      <div><dt>WhatsApp</dt><dd><a href="https://wa.me/34625771048">+34 625 771 048</a></dd><span></span></div>
+      <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/jazbedoya/">@jazbedoya</a></dd><span></span></div>
+      <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/jazm%C3%ADn-bedoya-a9000722a">Jazmín Bedoya</a></dd><span></span></div>
+      <div><dt>GitHub</dt><dd><a href="https://github.com/jazbedoya">github.com/jazbedoya</a></dd><span></span></div>
+      <div><dt>Upwork</dt><dd><a href="https://www.upwork.com/freelancers/~01a57377f8bc20ebcb">Perfil en Upwork</a></dd><span></span></div>
+    </dl>
+  </div>
+</section>
+<footer class="pie"><div class="wrap"><span>© 2026 Jazmín Bedoya · Málaga, España</span><span>Diseñado y construido con agentes de IA</span></div></footer>
+
+<!-- Barra inferior y cursores de agentes -->
+<style>
+.barra{position:fixed;left:50%;bottom:calc(14px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);z-index:50;display:flex;align-items:center;gap:12px;padding:6px 6px 6px 16px;border-radius:999px;background:rgba(110,90,78,.92);backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,.14);font:500 12px var(--m);color:#f1e6de;white-space:nowrap}
+.barra .vivo::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#e9bba8;margin-right:8px;box-shadow:0 0 0 3px rgba(233,187,168,.3)}
+.barra .sep{width:1px;height:18px;background:rgba(255,255,255,.25)}
+.barra a{background:var(--accb);color:#fff;text-decoration:none;font:600 13px Inter,sans-serif;padding:10px 16px;border-radius:999px}
+@media(max-width:480px){.barra .lugar,.barra .sep,.barra .ext{display:none}.barra{gap:10px}}
+.barra{transition:transform .35s ease,opacity .35s ease}
+.barra.oculta{transform:translate(-50%,140%);opacity:0;pointer-events:none}
+.cur{position:fixed;left:0;top:0;z-index:40;}
+#cursores-hero{position:absolute;inset:0;pointer-events:none;z-index:3}
+#cursores-hero .cur{position:absolute}
+.cur{pointer-events:none;display:flex;align-items:flex-start;gap:2px;will-change:transform}
+.cur svg{width:16px;height:16px;flex:none;margin-top:-2px}
+.cur span{font:600 11px/1 Inter,sans-serif;color:#3b2c25;box-shadow:0 4px 12px -6px rgba(59,44,37,.5);padding:5px 8px;border-radius:6px;margin-top:10px;white-space:nowrap}
+@media (prefers-reduced-motion:reduce){.cur{display:none}}
+</style>
+<div class="barra" role="note"><span class="vivo"><span id="nag">8</span> agentes<span class="ext"> de IA</span> en marcha</span><span class="sep"></span><span class="lugar">Málaga · remoto</span><a href="#contacto">Hablemos</a></div>
+<div id="cursores" aria-hidden="true"></div>
+
+<script>
+{
+const P = [
+ {t:'AsistIA', q:'Asistente con IA para negocios pequeños', st:'En producción', on:1, img:'asistia', alt:'Web de AsistIA con el chat de ejemplo de una inmobiliaria',
+  p:'Los negocios pequeños pierden clientes por contestar tarde y repiten las mismas respuestas por WhatsApp todo el día.',
+  h:['Contesta en la web y en WhatsApp con los documentos de cada negocio y cita el documento y la página.','Si la respuesta no está en sus documentos, lo dice y avisa a una persona.','Datos de cada empresa aislados, servidores en la UE y copias diarias que se restauran para comprobarlas.','Menos de 0,002 $ por conversación.'],
+  s:['Python','FastAPI','PostgreSQL + pgvector','Redis','Claude','Gemini','WhatsApp Business API','Next.js','Railway','Vercel'],
+  u:[['holaasistia.com/chat','https://holaasistia.com/chat'],['holaasistia.com','https://holaasistia.com']]},
+ {t:'Plataforma de cursos', q:'Vender cursos online con pagos y facturas automáticas', st:'En producción · desde dic. 2026', on:1, img:'cursos', alt:'Página de venta del curso Tu negocio en Google y en ChatGPT en 7 pasos',
+  p:'Vender un curso sin pasos manuales: dar acceso al pagar, facturar con IVA y quitar el acceso si hay reembolso.',
+  h:['Página de venta y pago con tarjeta, Apple Pay y Google Pay en Stripe.','Solo el webhook firmado de Stripe da acceso; factura con IVA por país y abono si hay reembolso.','Zona de alumnos con 7 vídeos subtitulados en español e inglés.','600 pruebas automáticas; probada con un pago y un reembolso reales.'],
+  s:['Next.js','React','TypeScript','Drizzle','PostgreSQL (Neon)','Stripe','Mux','Resend','Playwright','Vitest','Netlify'],
+  u:[['cursos.holaasistia.com','https://cursos.holaasistia.com']]},
+ {t:'Enerjet', q:'Web, simulador de ahorro, vídeos y presentación para un cliente', st:'Cliente · publicada', on:1, img:'enerjet', alt:'Portada de enerjet.es: ahorra combustible diésel sin modificar sus motores',
+  p:'Explicar un ahorro técnico de diésel a jefes de flota que quieren números, y que ninguna solicitud de prueba se pierda.',
+  h:['Simulador con 6 tipos de equipo: beneficio del primer año y a 5 años, litros y CO2 evitados.','Los certificados CAE explicados en tres pasos y calculados con los datos del cliente.','3 formularios que llegan al correo del dueño con lo que calculó cada cliente, en español e inglés.','Reels para España, Paraguay, Argentina y en inglés, y una presentación interactiva con QR para reuniones.'],
+  s:['WordPress','JavaScript','Contact Form 7','FluentSMTP','Google Analytics','ffmpeg','Voces con IA'],
+  u:[['enerjet.es','https://enerjet.es']]},
+ {t:'RutaReparto', q:'App de rutas para repartidores', st:'Publicada', on:1, img:'reparto', alt:'Tres pantallas de RutaReparto: escanear albaranes, siguiente entrega e informe del día',
+  p:'El repartidor ordena los albaranes a mano y, al acabar el día, nadie sabe bien qué se entregó y qué no.',
+  h:['Fotografía los albaranes y la app lee las direcciones y ordena la ruta con horas estimadas por turno.','Pantalla de conductor: siguiente entrega, navegar con Google Maps y marcar entregada o no entregada con motivo.','Informe del día en PDF para enviar por WhatsApp, sin nombres ni teléfonos de clientes.','El servidor no guarda fotos, direcciones ni teléfonos.'],
+  s:['JavaScript','Node.js','Tesseract (OCR)','OpenStreetMap + OSRM','CartoCiudad','Google Maps','jsPDF','Render'],
+  u:[['rutareparto.onrender.com','https://rutareparto.onrender.com']]},
+ {t:'Paraguay Nos Ayudamos', q:'App solidaria y gratuita para emergencias por inundaciones', st:'Publicada · gratis', on:1, img:'paraguay', alt:'Tres pantallas de Paraguay Nos Ayudamos: inicio con teléfonos de emergencia, foro y ofrecer ayuda',
+  p:'En una emergencia la información está dispersa: teléfonos, refugios, noticias y quién necesita qué.',
+  h:['Teléfonos de emergencia, noticias con fuente y hora, y mapa de refugios, salud y centros de acopio.','Formularios para pedir y ofrecer ayuda, y un foro de avisos que se borran a las 48 horas.','Guías que funcionan sin conexión y sin pedir contraseñas ni datos bancarios.'],
+  s:['HTML, CSS y JavaScript','Supabase','Service worker (sin conexión)','GitHub Pages'],
+  u:[['paraguaynosayudamos.github.io','https://paraguaynosayudamos.github.io']]},
+ {t:'Foresca', q:'Contratos de alquiler y un chat con sus propios datos', st:'Cliente · en uso desde nov. 2026', on:1, img:'', alt:'',
+  p:'Renovar contratos de alquiler a mano con su plantilla y buscar tarifas entre muchos documentos.',
+  h:['AsistIA prepara el contrato renovado con su plantilla y el correo para firmarlo.','Nada se envía hasta que alguien del equipo pulsa «Enviar».','El equipo pregunta por tarifas y habitaciones y la respuesta sale de sus documentos.'],
+  s:['AsistIA','Python','PostgreSQL + pgvector','Claude'],
+  u:[], priv:'Panel privado del cliente'},
+ {t:'Tres Lapachos', q:'Web para vender lotes de terreno', st:'Demo con datos de ejemplo', on:0, img:'lotes', alt:'Lotes de colores dibujados sobre la foto de dron de una finca',
+  p:'Vender lotes por WhatsApp con fotos sueltas: el comprador no ve dónde está cada lote ni cuánto cuesta.',
+  h:['Entrada con un vuelo desde el espacio hasta la finca.','Lotes dibujados sobre la foto del dron: un toque muestra medidas, precio contado y cuotas.','Plano interactivo y vista 360°.'],
+  s:['JavaScript','Canvas','Imágenes de satélite y dron','Vista 360°'],
+  u:[], priv:'Vídeo de la demo en Instagram'},
+ {t:'Vídeos con IA', q:'Reels y un vídeo para inversores', st:'Publicados en Instagram', on:1, img:'videos', alt:'Portadas de los vídeos de Enerjet, Agro Digital y AsistIA',
+  p:'Explicar un producto en 30 a 90 segundos a quien hace scroll, en su idioma y en su moneda.',
+  h:['Enerjet en cuatro versiones: España, inglés, Paraguay en guaraníes y Argentina en pesos.','Vídeo para inversores de Agro Digital, un marketplace mayorista.','Reels de AsistIA, RutaReparto y Paraguay Nos Ayudamos con voz IA y subtítulos palabra a palabra.'],
+  s:['Canvas','Playwright','ffmpeg','Python','Voces con IA','Metricool'],
+  u:[['@hola.asistia en Instagram','https://www.instagram.com/hola.asistia/']]}
+];
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const foresca = `<div class="mock"><div class="q">Renueva el contrato de la habitación 4, un año más.</div><div class="a">Hecho con vuestra plantilla. Te dejo el contrato y el correo de firma para revisarlos.</div><div class="doc"><span>Contrato · Habitación 4 · borrador</span><b>Enviar</b></div><small>Recreación con datos de ejemplo: el panel real es privado.</small></div>`;
+const carril = document.getElementById('carril');
+carril.innerHTML = P.map((x, i) => `<article class="card" aria-label="${esc(x.t)}">
+  <div class="im">${x.img ? `<img src="img/${x.img}.webp" alt="${esc(x.alt)}" loading="lazy">` : foresca}<span class="estado${x.on ? ' on' : ''}">${esc(x.st)}</span></div>
+  <div class="cu">
+    <div class="nt"><span class="n">${String(i + 1).padStart(2, '0')}</span><h3>${esc(x.t)}</h3></div>
+    <p class="que">${esc(x.q)}</p>
+    <dl><div><dt>El problema</dt><dd>${esc(x.p)}</dd></div>
+    <div><dt>Lo que hice</dt><dd><ul>${x.h.map(l => `<li>${esc(l)}</li>`).join('')}</ul></dd></div>
+    <div><dt>Stack</dt><dd class="tags">${x.s.map(s => `<span>${esc(s)}</span>`).join('')}</dd></div></dl>
+    <div class="ir">${x.u.map(([l, h]) => `<a href="${esc(h)}">${esc(l)} ↗</a>`).join('')}${x.priv ? `<span>${esc(x.priv)}</span>` : ''}</div>
+  </div></article>`).join('');
+const paso = d => { const c = carril.querySelector('.card'); carril.scrollBy({left: d * (c.offsetWidth + 18), behavior: 'smooth'}); };
+document.getElementById('prev').addEventListener('click', () => paso(-1));
+document.getElementById('next').addEventListener('click', () => paso(1));
+const cuenta = document.getElementById('cuenta'), total = String(P.length).padStart(2, '0');
+const marca = () => { const c = carril.querySelector('.card'); const i = Math.round(carril.scrollLeft / (c.offsetWidth + parseFloat(getComputedStyle(carril).columnGap || 18))); cuenta.innerHTML = `<b>${String(Math.min(P.length, i + 1)).padStart(2, '0')}</b> / ${total}`; };
+carril.addEventListener('scroll', () => requestAnimationFrame(marca), {passive: true}); marca();
+carril.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); paso(1); } if (e.key === 'ArrowLeft') { e.preventDefault(); paso(-1); } });
+
+const G = [
+ ['Clientes atendidos a cualquier hora','Tu asistente contesta en la web y en WhatsApp con tus documentos, también a las 23:40.','Visto en AsistIA'],
+ ['Nada sale sin tu clic','Contratos, correos y mensajes esperan a que tú pulses «Enviar».','Visto en Foresca'],
+ ['Ninguna solicitud perdida','Cada formulario llega a tu correo con lo que el cliente calculó o pidió.','Visto en Enerjet'],
+ ['Cobros que no fallan en silencio','Pago, acceso, factura con IVA y reembolso automáticos, probados con dinero real.','Visto en la plataforma de cursos'],
+ ['Costes que puedes pagar','Planes gratuitos donde se puede y céntimos por conversación donde no.','Visto en cursos y AsistIA'],
+ ['Probado antes de entregar','Pruebas en cada cambio y copias de seguridad que se restauran para comprobarlas.','Visto en AsistIA y cursos'],
+ ['Tu producto, explicado','Vídeos, presentaciones y calculadoras que tu cliente entiende en segundos.','Visto en Enerjet'],
+ ['Tus datos, tuyos','Servidores en la UE y los datos de cada empresa separados de los demás.','Visto en AsistIA']
+];
+document.getElementById('gana').innerHTML = G.map(([t, p, v]) => `<article><h3>${esc(t)}</h3><p>${esc(p)}</p><small>${esc(v)}</small></article>`).join('');
+
+const barra = document.querySelector('.barra'), ctas = document.querySelector('.hero .ctas');
+if (matchMedia('(max-width: 820px)').matches && 'IntersectionObserver' in window) {
+  barra.classList.add('oculta');
+  const io = new IntersectionObserver(([e]) => barra.classList.toggle('oculta', e.isIntersecting || e.boundingClientRect.top > 0));
+  io.observe(ctas);
+}
+const mail = document.getElementById('mail').textContent;
+const copia = async b => { const o = b.textContent; try { await navigator.clipboard.writeText(mail); b.textContent = 'Copiado'; } catch (e) { const r = document.createRange(); r.selectNodeContents(document.getElementById('mail')); const s = getSelection(); s.removeAllRanges(); s.addRange(r); b.textContent = 'Seleccionado: cópialo'; } setTimeout(() => b.textContent = o, 2200); };
+['copiar1', 'copiar2'].forEach(id => document.getElementById(id).addEventListener('click', e => copia(e.currentTarget)));
+
+/* Cursores de agentes: nombres de las herramientas con las que trabajo */
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const A = [['Claude Code','#e9bba8'],['Pruebas','#d8c1b0'],['RAG','#f0d2c4'],['Stripe','#d6a7a0'],['Copias','#e6c9bd'],['Voz IA','#cdb3a2'],['Despliegue','#efc6b6'],['SEO','#dcb7a8']];
+  const movil = innerWidth < 700;
+  const n = movil ? 3 : A.length;
+  document.getElementById('nag').textContent = A.length;
+  const box = document.getElementById(movil ? 'cursores-hero' : 'cursores');
+  const zona = movil ? [.02, .98, .075, .15] : [.03, .82, .12, .72];
+  const C = A.slice(0, n).map(([t, c], i) => {
+    const el = document.createElement('div'); el.className = 'cur';
+    el.innerHTML = `<svg viewBox="0 0 16 16"><path d="M1 1l5.5 13 2-5.5L14 6.5z" fill="${c}" stroke="#3b2c25" stroke-width="1"/></svg><span style="background:${c}">${t}</span>`;
+    box.appendChild(el);
+    const rx = () => zona[0] + Math.random() * (zona[1] - zona[0] - (movil ? .32 : 0)), ry = () => zona[2] + Math.random() * (zona[3] - zona[2]);
+    return {el, rx, ry, x: rx(), y: ry(), tx: rx(), ty: ry(), v: .0016 + Math.random() * .0016, w: 0};
+  });
+  let last = 0;
+  const tick = now => {
+    const dt = Math.min(64, now - (last || now)); last = now;
+    const W = movil ? box.clientWidth : innerWidth, H = movil ? box.clientHeight : innerHeight;
+    for (const c of C) {
+      const dx = c.tx - c.x, dy = c.ty - c.y, d = Math.hypot(dx, dy);
+      if (d < .02) { c.w += dt; if (c.w > 700 + Math.random() * 1600) { c.tx = c.rx(); c.ty = c.ry(); c.w = 0; } }
+      else { const k = Math.min(1, c.v * dt / d * (0.4 + d)); c.x += dx * k; c.y += dy * k; }
+      c.el.style.transform = `translate(${(c.x * W) | 0}px,${(c.y * H) | 0}px)`;
+    }
+    requestAnimationFrame(tick);
+  };
+  requestAnimationFrame(tick);
+}
+}
+</script>
+</body>
+</html>
